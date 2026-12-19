@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "sptest",
+  "version": "1.1.0-abot1",
+  "name": "Single Player Test (Abot Rebuild)",
+  "description": "Server-side single-player test world, multi-alt background sessions, view takeover and combat automation. Rebuilt from decompiled sources.",
+  "authors": [
+    "mantou",
+    "YG (rebuild)"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.sptest.client.SptestClient"
+    ]
+  },
+  "mixins": [
+    "sptest.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
