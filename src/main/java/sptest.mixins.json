@@ -1,0 +1,38 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.sptest.client.mixin",
+  "plugin": "com.example.sptest.client.mixin.SptestMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientAccessor",
+    "MinecraftClientMixin",
+    "ClientWorldMixin",
+    "ClientWorldMapAccessor",
+    "ClientPlayNetworkHandlerMixin",
+    "ClientPlayNetworkHandlerAccessor",
+    "ClientWaypointHandlerMixin",
+    "BaritonePlayerContextMixin",
+    "ClientInteractionManagerAccessor",
+    "ClientConnectionMixin",
+    "DeathScreenMixin",
+    "InGameHudMixin",
+    "BossBarHudAccessor",
+    "GameMenuScreenMixin",
+    "ChatScreenMixin",
+    "PlayerListHudMixin",
+    "IntegratedServerLoaderMixin",
+    "ServerResourcePackLoaderMixin",
+    "CameraAccessor",
+    "CameraMixin",
+    "MouseMixin",
+    "KeyboardInputMixin",
+    "HeldItemRendererMixin",
+    "EntityRenderManagerMixin",
+    "MinecraftClientSessionMixin",
+    "MeteorLogoutSpotsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
