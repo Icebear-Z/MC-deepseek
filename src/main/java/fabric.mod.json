@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sptest",
+  "version": "1.1.0",
+  "name": "Single Player Test",
+  "description": "在服务器中进入单人存档进行测试，无需退出服务器。",
+  "authors": ["mantou"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.sptest.client.SptestClient"]
+  },
+  "mixins": [
+    "sptest.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
